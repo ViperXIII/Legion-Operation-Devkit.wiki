@@ -25,3 +25,5 @@ Live Feed TV Screens.
 Re spawn Point and Map Marker.
 
 **SELECT EACH GROUP, RIGHT CLICK AN OBJECT AND SELECT "SAVE AS CUSTOM COMPOSITION" NAME EACH GROUP ACCORDINGLY.**
+
+Refer to Mission Requirements for next steps,
