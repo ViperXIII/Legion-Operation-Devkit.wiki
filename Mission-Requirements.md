@@ -48,6 +48,11 @@ Place the live feed screens (box 5)
 
 Once you have completed the step(s) in Compiling Mission page, play your mission in multiplayer and make sure everything is well!
 
+*Step Seven**
+
+Save and name your mission file, make sure you name you mission file "Legion Operation Server", if you have an updated version you are submitting add "v1" to the end, where 1 goes up with each version, example: "Legion Operation Server v1". Also make sure you do not have the binarize option unchecked.
+
+<a href="https://ibb.co/MDpmj9t"><img src="https://i.ibb.co/zhbzLNB/20190203010915-1.jpg" alt="20190203010915-1" border="0"></a>
 
 
 
