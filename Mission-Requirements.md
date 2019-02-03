@@ -1,3 +1,6 @@
+Quick note about mods; make sure you are only loading required mods to create the mission, no client side mods. And as a general rule of thumb. if the mod has units, it must have an ace compat mod also.
+
+
 **Step one**
 
 Place the mission modules (box 2) and playable units (box 3) on your map. You can edit what loadout each unit loads in with by right clicking the unit, selecting edit loudout - either BI virtual arsenal or ACE arsenal. 
