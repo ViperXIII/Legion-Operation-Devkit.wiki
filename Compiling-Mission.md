@@ -1,3 +1,7 @@
+**You will need .pbo manager for these steps, download link bellow. follow the link, download and install before proceeding**
+
+http://www.armaholic.com/page.php?id=16369
+
 This part is simple!
 
 Copy all of the files from the Devkit download (the file containing the devkit mission), and copy all of the files from the folder called Mission Framework.
