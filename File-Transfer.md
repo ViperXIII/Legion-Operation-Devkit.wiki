@@ -3,3 +3,7 @@
 In order to be able to open the Devkit in your arma 3 editor you must first download the repository (the github file) you can do this by click on the green tab called "clone or download"
 
 <a href="https://ibb.co/3mt3F39"><img src="https://i.ibb.co/Swqjmj4/Screenshot-84.png" alt="Screenshot-84" border="0"></a>
+
+**Step two**
+
+Locate the downloaded file (usually in your downloads folder) and copy the file named "Legion-Operation-Devkit\Devkit\Legion%20Operation%20Devkit.VR" into your documents folder called "Documents\Arma 3 - Other Profiles\*yourprofilename*\missions" where *yourprofilename* is the name of your arma 3 profile. if you are using the original profile that was created on first launch of the game, you would do the same process except use the "Arma 3" folder not the "Arma 3 - Other Profiles" folder.
