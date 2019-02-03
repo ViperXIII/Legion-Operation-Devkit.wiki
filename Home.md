@@ -8,6 +8,13 @@ Table of Contents:
  - Compiling Mission
  - Mission Request Forum
 
+Steps:
+- Transfer files
+- Make mission (mission requirements)
+- Compile Mission
+- Put in Mission request forum
+
 
 Note: If you have any questions feel free to message viper on discord at anytime! :)
+
   
