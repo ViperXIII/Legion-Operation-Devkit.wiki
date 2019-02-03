@@ -15,4 +15,6 @@ If you are using the original profile that was created on first launch of the ga
 <a href="https://ibb.co/8mG6Pqp"><img src="https://i.ibb.co/L0Bn9mW/Screenshot-85.png" alt="Screenshot-85" border="0"></a>
 <a href="https://ibb.co/KjJz5Pf"><img src="https://i.ibb.co/HDjpKSb/Screenshot-86.png" alt="Screenshot-86" border="0"></a>
 
+Once you have done this you should have access to the devkit in the arma 3 editor! Refer to Devkit overview for next steps!
+
 
